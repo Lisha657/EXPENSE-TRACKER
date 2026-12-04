@@ -37,10 +37,6 @@ Tests cover validation, database operations, filtering, sorting, monthly summari
 - The application is intended for local use and is not configured for public deployment.
 - Browser-based end-to-end testing is not included.
 
-## Data flow
-
-The frontend communicates with the Python server through JSON endpoints. The server validates requests and delegates database operations to SQLite. Monetary values are converted between rupees and paise at the application boundary.
-
 ## Project structure
 
 ```text
@@ -57,3 +53,7 @@ expense-tracker/
 ├── .gitignore
 └── README.md
 ```
+## Data flow
+
+The frontend communicates with the Python server through JSON endpoints. The server validates requests and delegates database operations to SQLite. Monetary values are converted between rupees and paise at the application boundary.
+
